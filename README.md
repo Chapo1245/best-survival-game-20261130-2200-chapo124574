@@ -1,5 +1,8 @@
 # EMBERFALL — Survive the Ashen Wilds
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/Chapo1245/best-survival-game-20261130-2200-chapo124574/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/Chapo1245/best-survival-game-20261130-2200-chapo124574/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 [![Stars](https://img.shields.io/github/stars/Chapo1245/best-survival-game-20261130-2200-chapo124574?style=flat-square)](https://github.com/Chapo1245/best-survival-game-20261130-2200-chapo124574)
 [![License: MIT](https://img.shields.io/github/license/Chapo1245/best-survival-game-20261130-2200-chapo124574?style=flat-square)](LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/Chapo1245/best-survival-game-20261130-2200-chapo124574?style=flat-square)](https://github.com/Chapo1245/best-survival-game-20261130-2200-chapo124574/commits/main)
